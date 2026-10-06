@@ -1,0 +1,25 @@
+numpy 
+pandas
+
+# classification -> FACE RECOGNATION
+scikit-learn 
+dlib-bin
+
+# Face Embeddings
+git+https://github.com/ageitgey/face_recognition_models
+setuptools
+
+# Database
+supabase
+bcrypt      # for Hasing password
+
+segno       # QR code
+pillow      # image preprocessing
+
+
+# frontent library
+streamlit
+
+
+librosa
+resemblyzer
