@@ -8,10 +8,10 @@ from src.screens.teacher_screen import teacher_screen
 def main():
 
 
-    if 'login-type' not in st.session_state:
-        st.session_state['login-type'] = None
+    if 'login_type' not in st.session_state:
+        st.session_state['login_type'] = None
 
-    match st.session_state['login-type']:
+    match st.session_state['login_type']:
         case 'teacher':
             teacher_screen()
 

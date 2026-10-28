@@ -89,6 +89,7 @@ def style_base_layout():
                     border-radius: 1.5 rem !important;
                     background-color: #EB459E !important;
                     color: white !important;
+                    border: none !important;
                     padding: 10px 20px !important;
                     transition: transform 0.25s ease-in-out !important;
                 }
