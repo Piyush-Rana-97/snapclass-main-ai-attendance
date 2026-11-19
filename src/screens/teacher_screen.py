@@ -84,6 +84,7 @@ def teacher_screen_register():
         st.button("Register Now", icon=":material/passkey:", shortcut="control+enter", width="stretch")
 
     with btncol2:
-        st.button("Login Instead", type="primary", icon=":material/passkey:", width="stretch")
+        if st.button("Login Instead", type="primary", icon=":material/passkey:", width="stretch"):
+            st.session_state.teacher_login_type = 'login'
 
     footer_dashboard()
