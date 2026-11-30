@@ -8,7 +8,7 @@ dlib-bin
 
 # Face Embeddings
 git+https://github.com/ageitgey/face_recognition_models
-setuptools
+setuptools<70.0.0
 
 # Database
 supabase
