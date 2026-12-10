@@ -94,10 +94,10 @@ def teacher_tab_manage_subjects():
     subjects = get_teacher_subjects(teacher_id)
     if subjects:
         for sub in subjects:
-            stats = {
+            stats = [
                 ("🫂", "Students", sub['total_students']),
                 ("🕰️", "Classes", sub['total_classes'])
-            }
+            ]
 
         def share_btn():
             if st.button(f"Share Code: {sub['name']}", key=f"share_{sub['subject_code']}", icon=":material/share:"):
