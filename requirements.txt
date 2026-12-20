@@ -1,3 +1,6 @@
+# frontent library
+streamlit
+
 # Utilities
 numpy 
 pandas
@@ -17,9 +20,6 @@ bcrypt      # for Hasing password
 segno       # QR code
 pillow      # image preprocessing
 
-
-# frontent library
-streamlit
 
 
 librosa
